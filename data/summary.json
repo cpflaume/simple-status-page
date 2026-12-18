@@ -1,7 +1,7 @@
 {
   "name": "copf-demo status",
   "description": "Live status of the public copf-demo.de services.",
-  "generated_at": "2026-12-17T22:34:25+00:00",
+  "generated_at": "2026-12-18T01:44:51+00:00",
   "overall_status": "operational",
   "overall_text": "All systems operational",
   "display": {
@@ -16,17 +16,12 @@
       "type": "http",
       "url": "https://announcements.copf-demo.de/",
       "status": "up",
-      "latency_ms": 572,
+      "latency_ms": 559,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-17T22:34:26+00:00",
+      "checked_at": "2026-12-18T01:44:51+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
-        {
-          "date": "2026-09-19",
-          "status": "up",
-          "uptime": 100.0
-        },
         {
           "date": "2026-09-20",
           "status": "up",
@@ -469,6 +464,11 @@
         },
         {
           "date": "2026-12-17",
+          "status": "up",
+          "uptime": 100.0
+        },
+        {
+          "date": "2026-12-18",
           "status": "up",
           "uptime": 100.0
         }
@@ -481,17 +481,12 @@
       "type": "http",
       "url": "https://jurtenburg.copf-demo.de/",
       "status": "up",
-      "latency_ms": 548,
+      "latency_ms": 552,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-17T22:34:27+00:00",
+      "checked_at": "2026-12-18T01:44:52+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
-        {
-          "date": "2026-09-19",
-          "status": "up",
-          "uptime": 100.0
-        },
         {
           "date": "2026-09-20",
           "status": "up",
@@ -934,6 +929,11 @@
         },
         {
           "date": "2026-12-17",
+          "status": "up",
+          "uptime": 100.0
+        },
+        {
+          "date": "2026-12-18",
           "status": "up",
           "uptime": 100.0
         }
@@ -946,17 +946,12 @@
       "type": "http",
       "url": "https://provisioncalculator.copf-demo.de/",
       "status": "up",
-      "latency_ms": 558,
+      "latency_ms": 456,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-17T22:34:27+00:00",
+      "checked_at": "2026-12-18T01:44:52+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
-        {
-          "date": "2026-09-19",
-          "status": "up",
-          "uptime": 100.0
-        },
         {
           "date": "2026-09-20",
           "status": "up",
@@ -1399,6 +1394,11 @@
         },
         {
           "date": "2026-12-17",
+          "status": "up",
+          "uptime": 100.0
+        },
+        {
+          "date": "2026-12-18",
           "status": "up",
           "uptime": 100.0
         }
@@ -1413,15 +1413,10 @@
       "status": "up",
       "latency_ms": 565,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-17T22:34:28+00:00",
+      "checked_at": "2026-12-18T01:44:53+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
-        {
-          "date": "2026-09-19",
-          "status": "up",
-          "uptime": 100.0
-        },
         {
           "date": "2026-09-20",
           "status": "up",
@@ -1864,6 +1859,11 @@
         },
         {
           "date": "2026-12-17",
+          "status": "up",
+          "uptime": 100.0
+        },
+        {
+          "date": "2026-12-18",
           "status": "up",
           "uptime": 100.0
         }
@@ -1876,17 +1876,12 @@
       "type": "http",
       "url": "https://showcase.copf-demo.de/",
       "status": "up",
-      "latency_ms": 475,
+      "latency_ms": 448,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-17T22:34:28+00:00",
+      "checked_at": "2026-12-18T01:44:53+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
-        {
-          "date": "2026-09-19",
-          "status": "up",
-          "uptime": 100.0
-        },
         {
           "date": "2026-09-20",
           "status": "up",
@@ -2329,6 +2324,11 @@
         },
         {
           "date": "2026-12-17",
+          "status": "up",
+          "uptime": 100.0
+        },
+        {
+          "date": "2026-12-18",
           "status": "up",
           "uptime": 100.0
         }
@@ -2341,17 +2341,12 @@
       "type": "http",
       "url": "https://announcements.copf-demo.de/v3/api-docs",
       "status": "up",
-      "latency_ms": 415,
+      "latency_ms": 473,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-17T22:34:29+00:00",
+      "checked_at": "2026-12-18T01:44:54+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
-        {
-          "date": "2026-09-19",
-          "status": "up",
-          "uptime": 100.0
-        },
         {
           "date": "2026-09-20",
           "status": "up",
@@ -2794,6 +2789,11 @@
         },
         {
           "date": "2026-12-17",
+          "status": "up",
+          "uptime": 100.0
+        },
+        {
+          "date": "2026-12-18",
           "status": "up",
           "uptime": 100.0
         }
@@ -2806,17 +2806,12 @@
       "type": "http",
       "url": "https://jurtenburg.copf-demo.de/v3/api-docs",
       "status": "up",
-      "latency_ms": 565,
+      "latency_ms": 453,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-17T22:34:29+00:00",
+      "checked_at": "2026-12-18T01:44:54+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
-        {
-          "date": "2026-09-19",
-          "status": "up",
-          "uptime": 100.0
-        },
         {
           "date": "2026-09-20",
           "status": "up",
@@ -3259,6 +3254,11 @@
         },
         {
           "date": "2026-12-17",
+          "status": "up",
+          "uptime": 100.0
+        },
+        {
+          "date": "2026-12-18",
           "status": "up",
           "uptime": 100.0
         }
@@ -3271,17 +3271,12 @@
       "type": "http",
       "url": "https://provisioncalculator.copf-demo.de/v3/api-docs",
       "status": "up",
-      "latency_ms": 439,
+      "latency_ms": 551,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-17T22:34:30+00:00",
+      "checked_at": "2026-12-18T01:44:55+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
-        {
-          "date": "2026-09-19",
-          "status": "degraded",
-          "uptime": 100.0
-        },
         {
           "date": "2026-09-20",
           "status": "up",
@@ -3724,6 +3719,11 @@
         },
         {
           "date": "2026-12-17",
+          "status": "up",
+          "uptime": 100.0
+        },
+        {
+          "date": "2026-12-18",
           "status": "up",
           "uptime": 100.0
         }
