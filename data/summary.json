@@ -1,7 +1,7 @@
 {
   "name": "copf-demo status",
   "description": "Live status of the public copf-demo.de services.",
-  "generated_at": "2026-12-27T09:16:07+00:00",
+  "generated_at": "2026-12-27T16:21:43+00:00",
   "overall_status": "operational",
   "overall_text": "All systems operational",
   "display": {
@@ -16,9 +16,9 @@
       "type": "http",
       "url": "https://announcements.copf-demo.de/",
       "status": "up",
-      "latency_ms": 502,
+      "latency_ms": 463,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-27T09:16:07+00:00",
+      "checked_at": "2026-12-27T16:21:43+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
@@ -481,11 +481,11 @@
       "type": "http",
       "url": "https://jurtenburg.copf-demo.de/",
       "status": "up",
-      "latency_ms": 464,
+      "latency_ms": 472,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-27T09:16:08+00:00",
-      "uptime_24h": 20.0,
-      "uptime_90d": 96.379,
+      "checked_at": "2026-12-27T16:21:44+00:00",
+      "uptime_24h": 40.0,
+      "uptime_90d": 96.389,
       "days": [
         {
           "date": "2026-09-29",
@@ -935,7 +935,7 @@
         {
           "date": "2026-12-27",
           "status": "down",
-          "uptime": 50.0
+          "uptime": 66.667
         }
       ]
     },
@@ -946,9 +946,9 @@
       "type": "http",
       "url": "https://provisioncalculator.copf-demo.de/",
       "status": "up",
-      "latency_ms": 452,
+      "latency_ms": 470,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-27T09:16:08+00:00",
+      "checked_at": "2026-12-27T16:21:44+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
@@ -1411,9 +1411,9 @@
       "type": "http",
       "url": "https://backup.copf-demo.de/",
       "status": "up",
-      "latency_ms": 487,
+      "latency_ms": 421,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-27T09:16:09+00:00",
+      "checked_at": "2026-12-27T16:21:44+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
@@ -1876,9 +1876,9 @@
       "type": "http",
       "url": "https://showcase.copf-demo.de/",
       "status": "up",
-      "latency_ms": 458,
+      "latency_ms": 457,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-27T09:16:09+00:00",
+      "checked_at": "2026-12-27T16:21:45+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
@@ -2341,9 +2341,9 @@
       "type": "http",
       "url": "https://announcements.copf-demo.de/v3/api-docs",
       "status": "up",
-      "latency_ms": 1265,
+      "latency_ms": 467,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-27T09:16:11+00:00",
+      "checked_at": "2026-12-27T16:21:45+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
@@ -2806,9 +2806,9 @@
       "type": "http",
       "url": "https://jurtenburg.copf-demo.de/v3/api-docs",
       "status": "up",
-      "latency_ms": 1791,
+      "latency_ms": 438,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-27T09:16:13+00:00",
+      "checked_at": "2026-12-27T16:21:46+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
@@ -3271,9 +3271,9 @@
       "type": "http",
       "url": "https://provisioncalculator.copf-demo.de/v3/api-docs",
       "status": "up",
-      "latency_ms": 474,
+      "latency_ms": 446,
       "detail": "HTTP 200",
-      "checked_at": "2026-12-27T09:16:13+00:00",
+      "checked_at": "2026-12-27T16:21:46+00:00",
       "uptime_24h": 100.0,
       "uptime_90d": 100.0,
       "days": [
